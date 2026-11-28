@@ -1,6 +1,6 @@
-# 寸心 · Cun Xin — Support
+# Support
 
-Development preview. There is no released journal build yet.
+Private validation candidate. Final Version 1.0 acceptance remains open.
 
 ## Before reporting a problem
 
@@ -8,15 +8,17 @@ Record the app version, device model, iOS version and steps that caused the prob
 
 ## Protect your writing
 
-This engineering host does not provide journal editing or a production backup workflow. Do not rely on it for storing private writing. In the finished app, keep independent backups; synchronization alone cannot protect against every deletion or failure.
+Use fictional entries during private validation. Create an independent portable backup and verify that you can inspect it before relying on the app for private writing. Synchronization alone cannot protect against every deletion or failure. Report unexpected save, sync or restore errors before removing any source copy.
 
 ## Contact
 
 Report a reproducible problem through the Issues tab of purplemochi48/CunXinJournal-Support on GitHub. Reports are PUBLIC and require a GitHub account. Never post private writing, photographs, precise location, backups or passwords. The developer does not request journal files for ordinary support. This route is available before a public App Store submission; no response-time promise is made.
 
-# 寸心 · Cun Xin — 支持
+---
 
-开发预览版。目前尚无正式发布的日记构建。
+# 支持
+
+私有验证候选版。最终1.0版本尚未验收。
 
 ## 报告问题前
 
@@ -24,12 +26,8 @@ Report a reproducible problem through the Issues tab of purplemochi48/CunXinJour
 
 ## 保护您的文字
 
-本工程测试容器不提供日记编辑或正式备份流程。请勿用其保存私人文字。正式版本中也应保留独立备份；仅靠同步无法防止所有删除或故障。
+私有验证期间请使用虚构随笔。依赖应用保存私人文字前，请创建独立可移植备份并确认可检查该备份。仅靠同步无法防止所有删除或故障。如发生保存、同步或恢复错误，请在移除源副本前报告。
 
 ## 联系方式
 
 可通过 GitHub 上 purplemochi48/CunXinJournal-Support 的 Issues 标签报告可复现的问题。报告是公开的，需使用 GitHub 账户。请勿发布私人文字、照片、精确位置、备份或密码。开发者不会为普通支持请求日记文件。本渠道在公开 App Store 提交前即可使用，不承诺回复时限。
-
-[Privacy / 隐私政策](PRIVACY.md) · [Support / 支持](SUPPORT.md) · [Report an issue / 报告问题](https://github.com/purplemochi48/CunXinJournal-Support/issues)
-
-[Apple Standard EULA / Apple 标准许可协议](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
